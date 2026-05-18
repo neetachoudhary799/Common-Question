@@ -1,10 +1,12 @@
-//Sprint Retrospective
-Team discusses:
+//Sprint Retrospective(held a meeting)
 
+Team discusses:
 What went well
 What problems happened
 How to improve next sprint
+So retrospective happens at the end of the sprint.
 
 
 eiska matalb hein ki hum team dicussion karte hein
 kya acha hein ,kya problem hein, eisko hum kaise perfect kar skte hein.
+retrospective Sprint humara end mein hota hein. 
