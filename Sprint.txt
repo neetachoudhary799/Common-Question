@@ -1,17 +1,16 @@
 //sprint
-Hindi
-ek bhut bde project ko divide karke ek small project mein divide kiya jata hein aur uske sath time mention kiya jata hein.usko hum sprint kahte hein.
-sprint small hoti (hein 1 ya 2 week)
-sprint k andar humne jitna time(1 week or 2 week) mention kiya hota hein itne timr mein hume project ko fininsh karna hota hein.
+//English
+A Big Project,It is divide into a small project  With mention time.It is called Sprint.
+A Sprint is a short, fixed period of time in Agile development where a team completes a set of planned tasks
+It will finish the task withintimeframe is called sprint.Example (Sprint 1)
 
+It's Benefit.
+>>we provide bouns and good feedback though Every sprint finish.
+>>withinframe ,we will finish the task.
+>>Project will be on track.
+>>It's time frame 1 or 2 week.
+>>very less chance to get error bcz We focous on only one task.\
 
-benefit  
-jaise ki withintime frame humproject ko finish kar rhe hein.
-esse project track  mein rhta hein.
-appraisal ya bouns mil jata hein customer ko.
-every sprint k baad client ki feedback a jati hein.
-Error kam atte hein kyki humara focous only one task par hota hein.
-Plan → Develop → Test → Review → Improve
 
 Example 
 Sprint 1 (1 week )
@@ -40,17 +39,24 @@ Collection Page
  >>top of Banner Image
 
 
-//English
-A Big Project,It is divide into a small project  With mention time.It is called Sprint.
-A Sprint is a short, fixed period of time in Agile development where a team completes a set of planned tasks
-It will finish the task withintimeframe is called sprint.Example (Sprint 1)
+Hindi
+ek bhut bde project ko divide karke ek small project mein divide kiya jata hein aur uske sath time mention kiya jata hein.usko hum sprint kahte hein.
+sprint small hoti (hein 1 ya 2 week)
+sprint k andar humne jitna time(1 week or 2 week) mention kiya hota hein itne timr mein hume project ko fininsh karna hota hein.
 
-It's Benefit.
->>we provide bouns and good feedback though Every sprint finish.
->>withinframe ,we will finish the task.
->>Project will be on track.
->>It's time frame 1 or 2 week.
->>very less chance to get error bcz We focous on only one task.
+
+benefit  
+jaise ki withintime frame humproject ko finish kar rhe hein.
+esse project track  mein rhta hein.
+appraisal ya bouns mil jata hein customer ko.
+every sprint k baad client ki feedback a jati hein.
+Error kam atte hein kyki humara focous only one task par hota hein.
+Plan → Develop → Test → Review → Improve
+
+
+
+
+
 
 
 
