@@ -1,0 +1,17 @@
+//UAT (User Acceptance Testing)
+English
+It is our end phase. when development phase is complete then project goes to client test.client check its businness need fullfill or not.we can also say that. its test the complete site.
+
+Main Purpose of UAT
+Feature works correctly
+Business requirements are fulfilled
+User flow is smooth
+Application is ready for production/live deployment
+
+
+Hindi
+yah humare end ka phase hein 
+jab humara complete project finish ho jata hein tab 
+humara project UAT phase mein jata hein 
+UAT ka matlab hein testing client end. vo test kregya ki jo mere bussiness ki need thi vo fullfill huyi ki ki nhi.
+
