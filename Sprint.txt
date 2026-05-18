@@ -1,13 +1,15 @@
 //sprint
+Hindi
 ek bhut bde project ko divide karke ek small project mein divide kiya jata hein aur uske sath time mention kiya jata hein.usko hum sprint kahte hein
 sprint k andar humne jitna time mention kiya hota hein itne timr mein hume project ko fininsh karna hota hein.
 
 benefit  
 jaise ki withintime frame humproject ko finish kar rhe hein.
-esse project track  hein rhta hein.
+esse project track  mein rhta hein.
 appraisal ya bouns mil jata hein customer ko.
 every sprint k baad client ki feedback a jati hein.
 Error kam atte hein kyki humara focous only one task par hota hein.
+Plan → Develop → Test → Review → Improve
 
 Example 
 Sprint 1 (1 week )
@@ -34,6 +36,18 @@ Collection Page
  >>sort by
  >>Pagination(refresh)
  >>top of Banner Image
+
+
+//English
+A Big Project,It is divide into a small project  With mention time.
+It will finish the task withintimeframe is called sprint.Example (Sprint 1)
+
+It's Benefit.
+>>we provide bouns and good feedback though Every sprint finish.
+>>withinframe ,we will finish the task.
+>>Project will be on track.
+>>It's time frame 1 or 2 week.
+>>very less chance to get error
 
 
 
