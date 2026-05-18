@@ -1,6 +1,7 @@
 //sprint
 Hindi
-ek bhut bde project ko divide karke ek small project mein divide kiya jata hein aur uske sath time mention kiya jata hein.usko hum sprint kahte hein
+ek bhut bde project ko divide karke ek small project mein divide kiya jata hein aur uske sath time mention kiya jata hein.usko hum sprint kahte hein.
+sprint small hoti (hein 1 ya 2 week)
 sprint k andar humne jitna time(1 week or 2 week) mention kiya hota hein itne timr mein hume project ko fininsh karna hota hein.
 
 
