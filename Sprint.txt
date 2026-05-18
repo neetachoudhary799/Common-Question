@@ -1,0 +1,40 @@
+//sprint
+ek bhut bde project ko divide karke ek small project mein divide kiya jata hein aur uske sath time mention kiya jata hein.usko hum sprint kahte hein
+sprint k andar humne jitna time mention kiya hota hein itne timr mein hume project ko fininsh karna hota hein.
+
+benefit  
+jaise ki withintime frame humproject ko finish kar rhe hein.
+esse project track  hein rhta hein.
+appraisal ya bouns mil jata hein customer ko.
+every sprint k baad client ki feedback a jati hein.
+Error kam atte hein kyki humara focous only one task par hota hein.
+
+Example 
+Sprint 1 (1 week )
+Customer Desktop and Mobile
+ >>login
+ >>logout
+ >>forget
+ >>Added Address
+ >>update Customer Information
+ >>Show Order
+
+Sprint 2(2 Week)
+Product Page 
+ >>Images(Slick Slider)
+ >>Product price(campare price)
+ >>Extra Information Shows througth metaField
+ >>Recommeded Product
+ >>FAQ Question
+ >>add to cart
+Collection Page
+ >>Shows Product  
+ >>add to cart
+ >>Filter(size,color)
+ >>sort by
+ >>Pagination(refresh)
+ >>top of Banner Image
+
+
+
+
