@@ -1,7 +1,8 @@
 //sprint
 Hindi
 ek bhut bde project ko divide karke ek small project mein divide kiya jata hein aur uske sath time mention kiya jata hein.usko hum sprint kahte hein
-sprint k andar humne jitna time mention kiya hota hein itne timr mein hume project ko fininsh karna hota hein.
+sprint k andar humne jitna time(1 week or 2 week) mention kiya hota hein itne timr mein hume project ko fininsh karna hota hein.
+
 
 benefit  
 jaise ki withintime frame humproject ko finish kar rhe hein.
@@ -40,6 +41,7 @@ Collection Page
 
 //English
 A Big Project,It is divide into a small project  With mention time.It is called Sprint.
+A Sprint is a short, fixed period of time in Agile development where a team completes a set of planned tasks
 It will finish the task withintimeframe is called sprint.Example (Sprint 1)
 
 It's Benefit.
