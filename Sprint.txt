@@ -39,7 +39,7 @@ Collection Page
 
 
 //English
-A Big Project,It is divide into a small project  With mention time.
+A Big Project,It is divide into a small project  With mention time.It is called Sprint.
 It will finish the task withintimeframe is called sprint.Example (Sprint 1)
 
 It's Benefit.
@@ -47,7 +47,7 @@ It's Benefit.
 >>withinframe ,we will finish the task.
 >>Project will be on track.
 >>It's time frame 1 or 2 week.
->>very less chance to get error
+>>very less chance to get error bcz We focous on only one task.
 
 
 
