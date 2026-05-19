@@ -1,0 +1,28 @@
+//Agile
+Agile Methodology is a software development approach where projects are developed in small parts with continuous collaboration, testing, feedback, and improvements.
+
+Instead of building the entire project at once, teams work in short cycles called sprints.
+
+Main Goal of Agile
+Faster development
+Flexibility
+Continuous improvement
+Quick delivery
+Better collaboration
+
+
+Why Agile Is Used
+
+Before Agile, companies mostly used the Waterfall model, where:
+
+Entire project planning happened first
+Development took months
+Testing happened at the end
+Changes were difficult
+
+Agile solved this by:
+
+Delivering faster
+Allowing requirement changes
+Improving communication
+Reducing risks

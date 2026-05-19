@@ -1,0 +1,7 @@
+Developers start working on tasks.
+
+Daily meetings happen called:
+Daily Standups
+Tools commonly used:
+Jira
+Trello

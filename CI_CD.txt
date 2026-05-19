@@ -1,0 +1,15 @@
+CI/CD.
+
+CI = Continuous Integration
+Developers continuously merge code into a shared repository.
+
+CD = Continuous Delivery/Deployment
+Code is automatically tested and deployed.
+
+CI/CD Workflow
+Developer → Git Push → Build → Testing → Deployment
+
+Common CI/CD Tools
+GitHub Actions
+Jenkins
+GitLab CI/CD

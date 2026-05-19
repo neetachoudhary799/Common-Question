@@ -1,0 +1,32 @@
+Claude: Claude is an AI chatbot 
+setup kiya heinappne visiual studio k sath ya project k sath setup kiya jata hein.
+
+It is similar to:
+ChatGPT
+Google Gemini
+Microsoft Copilot
+
+Claude is mainly used for:
+Coding help
+Writing
+Summarization
+Research
+Debugging
+AI conversations
+
+
+Why Developers Use Claude
+
+Many developers use Claude because it is strong at:
+Long code understanding
+Refactoring
+Explaining concepts
+Writing documentation
+Large context handling
+
+Especially for:
+JavaScript
+React
+Shopify
+APIs
+Backend logic

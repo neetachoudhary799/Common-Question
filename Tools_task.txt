@@ -1,0 +1,6 @@
+Trello
+Jira
+Twello
+ 
+It is tools,it manages task .we check which person work on particular task .
+we can track and easly to manage.

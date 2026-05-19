@@ -8,6 +8,32 @@ Business requirements are fulfilled
 User flow is smooth
 Application is ready for production/live deployment
 
+Real Workflow of UAT
+1. Development Completed
+Feature is developed and internally tested.
+
+2. QA Testing Done
+QA team verifies bugs and functionality.
+
+3. UAT Starts
+Client or business users test real scenarios.
+
+Example:
+Add product to cart
+Apply discount
+Complete checkout
+Verify order confirmation
+
+4. Feedback/Bugs
+If issues are found:
+Bugs are reported
+Developers fix them
+Retesting happens
+
+5. Approval
+Once client approves:
+Feature goes live/production
+
 
 Hindi
 yah humare end ka phase hein 

@@ -1,0 +1,7 @@
+Scrum is an Agile framework used to manage software development projects in small iterations called sprints.
+
+It helps teams:
+
+work collaboratively,
+deliver features faster,
+track progress efficiently,
